@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>City Care Hospital</title>
+<title> Kainos Hospital</title>
 
 <style>
 *{
@@ -204,7 +204,7 @@ nav ul li{
 
 <header>
 <nav>
-<div class="logo">🏥 City Care Hospital</div>
+<div class="logo">🏥 Kainos Rohtak</div>
 
 <ul>
 <li><a href="#">Home</a></li>
@@ -294,13 +294,13 @@ nav ul li{
 <div class="grid">
 
 <div class="card">
-<h3>Dr. Rahul Sharma</h3>
+<h3>Dr. Anoop Dhangi</h3>
 <p>Cardiologist</p>
 <p>15+ Years Experience</p>
 </div>
 
 <div class="card">
-<h3>Dr. Priya Verma</h3>
+<h3>Dr. Ansul Sharma</h3>
 <p>Neurologist</p>
 <p>12+ Years Experience</p>
 </div>
@@ -367,7 +367,7 @@ nav ul li{
 
 <div class="testimonial">
 <p>"Clean hospital with modern facilities and quick service."</p>
-<h4>- Dr. Anoop Dhangi</h4>
+<h4>- Dr.Shekhawat </h4>
 </div>
 
 </div>
@@ -375,7 +375,7 @@ nav ul li{
 </section>
 
 <footer>
-<p>© 2026 City Care Hospital | Compassion • Care • Commitment</p>
+<p>© 2026 Kainos | Compassion • Care • Commitment</p>
 </footer>
 
 </body>
